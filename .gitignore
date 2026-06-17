@@ -1,0 +1,44 @@
+# API keys & secrets
+.env
+*.pem
+*.key
+credentials.json
+service-account.json
+
+# Python bytecode & caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Runtime data (generated at runtime, not source)
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Simulation output
+chronicle.md
+
+# OMO session data
+.omo/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
